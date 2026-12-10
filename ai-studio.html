@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Studio | UtsavSphere</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="ai">
+<div id="site-header"></div>
+<main>
+ <div class="page-hero"><h1>AI Studio</h1><p>Tell us about your event and get personalised design ideas in a click.</p></div>
+ <section class="block"><div class="wrap">
+  <form class="panel" id="aiForm">
+   <label for="aiEvent">Event type</label><select id="aiEvent"></select>
+   <label for="aiMode">Celebration type</label>
+   <select id="aiMode"><option value="normal">Regular</option><option value="eco">Eco-friendly 🌿</option><option value="ngo">NGO event 🤝</option></select>
+   <div class="row"><div><label for="aiMood">Style</label><select id="aiMood"><option value="traditional">Traditional</option><option value="modern">Modern</option><option value="fun">Fun &amp; playful</option></select></div>
+   <div><label for="aiColor">Colour mood</label><select id="aiColor"><option value="warm">Warm</option><option value="cool">Cool</option><option value="vibrant">Vibrant</option><option value="earthy">Earthy</option></select></div></div>
+   <label for="aiSize">Number of guests</label><input id="aiSize" type="number" min="1" value="50">
+   <p style="margin-top:18px"><button class="btn">Generate Ideas</button></p>
+  </form>
+  <div class="ideas" id="ideas" aria-live="polite"></div>
+ </div></section>
+</main>
+<div id="site-footer"></div>
+<script src="script.js"></script>
+</body>
+</html>

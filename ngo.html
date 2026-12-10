@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For NGOs | UtsavSphere</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="ngo">
+<div id="site-header"></div>
+<main>
+ <div class="page-hero"><h1>For NGOs</h1><p>Every community deserves a celebration. Find ways to celebrate festivals in an enjoyable, memorable and eco-friendly way with people of all abilities and ages.</p></div>
+ <section class="block"><div class="wrap">
+  <div class="title"><h2>Choose an Event</h2></div>
+  <div class="grid" id="ngoEvents"></div>
+  <div class="ngo-detail" id="ngoDetail" hidden></div>
+ </div></section>
+ <section class="block" style="padding-top:0"><div class="wrap">
+  <div class="title"><h2>Inclusive Event Checklist</h2></div>
+  <div class="panel wide" id="checks"></div>
+ </div></section>
+ <section class="block" style="padding-top:0"><div class="wrap">
+  <div class="title"><h2>Register Your NGO Event</h2></div>
+  <form class="panel" id="ngoForm" novalidate>
+   <label for="oname">Organisation name</label><input id="oname">
+   <div class="row"><div><label for="omail">Email</label><input id="omail" type="email"></div>
+   <div><label for="ophone">Phone (10 digits)</label><input id="ophone" inputmode="numeric" maxlength="10"></div></div>
+   <label for="ocause">Who do you work with?</label>
+   <select id="ocause"><option>Persons with disabilities</option><option>Children's home</option><option>Old-age home</option><option>Hospital or care centre</option><option>Underprivileged community</option><option>Mixed group</option></select>
+   <label for="oevent">Event</label><select id="oevent"></select>
+   <div class="row"><div><label for="odate">Event date</label><input id="odate" type="date"></div>
+   <div><label for="obenef">Number of beneficiaries</label><input id="obenef" type="number" min="1"></div></div>
+   <label for="oneeds">Accessibility or other needs (optional)</label><textarea id="oneeds" rows="3"></textarea>
+   <div class="err" id="oerr"></div>
+   <p style="margin-top:14px"><button class="btn">Save &amp; Review</button></p>
+  </form>
+ </div></section>
+</main>
+<div id="site-footer"></div>
+<script src="script.js"></script>
+</body>
+</html>
